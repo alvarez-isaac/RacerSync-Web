@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+    --rs-light-bg: #FFFFFF;
+    --rs-dark: #212529;
+    --rs-primary: #CC0000;
+    --rs-primary-hover: #E60000;
+    --rs-gray: #6C757D;
+    --rs-light-gray: #F8F9FA;
+    --rs-font-heading: 'Montserrat', sans-serif;
+    --rs-font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--rs-font-body);
+    color: var(--rs-dark);
+    background-color: var(--rs-light-bg);
+    line-height: 1.6;
+    padding-top: 72px; /* Ajuste para el navbar fijo */
+    position: relative;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--rs-font-heading);
+    font-weight: 700;
+    color: var(--rs-dark);
+    line-height: 1.2;
+}
+.text-primary { color: var(--rs-primary) !important; }
+
+/* --- Estilos del Navbar (Encabezado) --- */
+.navbar {
+    background-color: var(--rs-dark);
+    border-bottom: 3px solid var(--rs-primary);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+.navbar-brand { display: flex; align-items: center; }
+.navbar-brand img { height: 40px; margin-right: 10px; }
+.navbar-brand span { font-family: var(--rs-font-heading); font-weight: 700; font-size: 1.6rem; color: var(--rs-light-bg); }
+
+.nav-link {
+    color: var(--rs-light-bg) !important;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease-in-out;
+    position: relative;
+}
+.nav-link:hover, .nav-link.active { color: var(--rs-primary) !important; }
+
+/* Animación de la línea inferior */
+.nav-link::after { content: ''; position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: 0; height: 2px; background-color: var(--rs-primary); transition: width 0.3s ease-in-out; }
+.nav-link:hover::after, .nav-link.active::after { width: calc(100% - 2rem); }
+.navbar-toggler-icon { 
+    /* Ícono del toggler en color blanco/claro */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* --- Estilos de Botones --- */
+.btn-primary {
+    background-color: var(--rs-primary) !important;
+    border-color: var(--rs-primary) !important;
+    color: var(--rs-light-bg) !important;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 12px rgba(204, 0, 0, 0.25);
+}
+.btn-primary:hover {
+    background-color: var(--rs-primary-hover) !important;
+    border-color: var(--rs-primary-hover) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(204, 0, 0, 0.4);
+}
+
+/* --- Estilos de las Secciones --- */
+
+/* Estilos de la sección de características (usado en index.html) */
+.content-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+.content-section.bg-light {
+    background-color: var(--rs-light-gray) !important;
+}
+.feature-icon {
+    font-size: 3.5rem;
+    color: var(--rs-primary);
+    margin-bottom: 1.5rem;
+}
+
+/* Estilos de la sección de Contacto (usado en contact.html) */
+.contact-card {
+    background-color: var(--rs-light-gray);
+    border-radius: 0.75rem;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.info-box {
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+    height: 100%;
+}
+.info-box:hover {
+    background-color: rgba(204, 0, 0, 0.05);
+}
+
+/* --- Estilos del Footer (Pie de página) --- */
+.footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    background-color: var(--rs-light-bg);
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    text-align: center;
+}
+.footer .btn-link { 
+    color: var(--rs-gray); 
+    text-decoration: none; 
+    transition: color 0.3s ease-in-out; 
+    padding: 0.25rem 0; 
+    display: inline-block; 
+    margin: 0 0.75rem; 
+}
+.footer .btn-link:hover { color: var(--rs-primary); }

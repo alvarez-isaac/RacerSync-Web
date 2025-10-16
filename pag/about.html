@@ -1,130 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
+<html lang="es">
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RacerSync Sobre nosotros</title>
-        <link rel="icon" href="../img/logo (2).png">
+    <title>Sobre nosotros | RacerSync</title>
+    <link rel="icon" href="../img/logo (2).png">
+
+    <!-- Fuentes y Iconos (usando Font Awesome) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        crossorigin="anonymous"
     />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
-  </head>
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container">
-        <a class="navbar-brand" href="../index.html">
-          <img src="../img/logo (2).png" alt="logo" height="100px" />
-        </a>
-        <button
-          class="navbar-toggler"
-          data-bs-toggle="collapse"
-          data-bs-target="#menusito"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div
-          class="collapse navbar-collapse justify-content-center"
-          id="menusito"
-        >
-          <ul class="navbar-nav">
-            <li class="nav-item mx-3">
-              <a class="nav-link" href="../index.html">Inicio</a>
-            </li>
-            <li class="nav-item mx-3">
-              <a class="nav-link" href="./about.html">Sobre nosotros</a>
-            </li>
-            <li class="nav-item mx-3">
-              <a class="nav-link" href="./contact.html">Contacto</a>
-            </li>
-            <li class="nav-item mx-3">
-              <a class="nav-link" href="./download.html">Descarga</a>
-            </li>
-            <li class="nav-item mx-3">
-              <a class="nav-link" href="./ayuda.html">Ayuda</a>
-            </li>
-          </ul>
+    
+    <!-- Vinculación CSS corregida -->
+    <link rel="stylesheet" href="/css/style.css"> 
+</head>
+
+<body>
+    <!-- HEADER ESTANDARIZADO -->
+    <header class="fixed-top bg-dark">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                    <img src="../img/logo (2).png" alt="logo" height="40" class="me-2" /> 
+                    <span class="fw-bold fs-4 text-white">RacerSync</span>
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menusito"
+                    aria-controls="menusito"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                    class="collapse navbar-collapse justify-content-end"
+                    id="menusito"
+                >
+                    <ul class="navbar-nav align-items-lg-center">
+                        <li class="nav-item mx-lg-2">
+                            <a class="nav-link" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item mx-lg-2">
+                            <a class="nav-link active" href="./about.html">Sobre nosotros</a>
+                        </li>
+                        <li class="nav-item mx-lg-2">
+                            <a class="nav-link" href="./contact.html">Contacto</a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn btn-primary" href="./download.html">Descarga</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- Usamos content-section de tu CSS para padding estándar -->
+        <section class="content-section"> 
+            <div class="container pt-5">
+                
+                <!-- QUIÉNES SOMOS E INTRODUCCIÓN -->
+                <h1 class="display-3 mt-4 text-center">
+                    ¿Quiénes <span class="text-primary">Somos</span>?
+                </h1>
+                <!-- Eliminado text-dark y ajustado mx-auto para centrar -->
+                <p class="lead text-center my-4 mx-auto" style="max-width: 800px;">
+                    Somos un equipo de <strong>estudiantes de bachillerato técnico en desarrollo de software</strong> que identificó una necesidad crítica en el sector automotriz. Hemos creado RacerSync como una <strong>solución intuitiva, eficiente y adaptada</strong> para transformar la gestión de tu taller.
+                </p>
+
+                <!-- NUESTRA HISTORIA -->
+                <h2 class="display-4 text-center mt-5 mb-4">
+                    Nuestra <span class="text-primary">Historia</span>: De la Idea al Taller
+                </h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                         <!-- Eliminado fs-5, text-dark, y text-justify -->
+                         <p class="mb-5">
+                             El desarrollo de nuestro sistema surge como resultado de un profundo <strong>proceso de investigación técnica y social</strong>, enfocado en comprender las necesidades reales de los talleres automotrices. Como estudiantes, nos propusimos identificar los principales desafíos que enfrentan estos negocios en su gestión diaria.
+                             <br><br>
+                             A través de <strong>entrevistas con mecánicos, encargados de taller y personal administrativo</strong>, detectamos patrones comunes: la <strong>pérdida de información</strong>, los <strong>registros manuales poco confiables</strong>, la dificultad para dar seguimiento a reparaciones, y una gestión de inventario limitada.
+                             <br><br>
+                             Estos hallazgos evidenciaron una clara oportunidad de mejora. Con base en esta información, diseñamos un sistema que responde directamente a las problemáticas observadas. Nuestro software permite registrar vehículos como perfiles únicos, documentar su historial de reparaciones, y administrar inventarios de forma eficiente y segura. Todo ello desde una plataforma <strong>local, accesible y adaptada al entorno operativo de los talleres</strong>, usando tecnologías robustas como <strong>C# y SQL Server</strong>.
+                         </p>
+                    </div>
+                </div>
+                
+
+                <!-- CARRUSEL DE IMÁGENES -->
+                <h2 class="display-5 text-center mt-5 mb-4">
+                    Características Clave <span class="text-primary">del Sistema</span>
+                </h2>
+                <div id="aboutCarousel" class="carousel slide mb-5 shadow-lg rounded-3 overflow-hidden border border-primary border-4" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <!-- Placeholder temporal para imagen (si no tienes la imagen disponible en ese path) -->
+                            <img src="/img/historial.png" class="d-block w-100 object-fit-cover" alt="Taller automotriz organizado con RacerSync" style="height: 500px;" onerror="this.onerror=null; this.src='https://placehold.co/1000x500/CC0000/ffffff?text=GESTIÓN+Y+EFICIENCIA';">
+                            <!-- Nota: Si tienes las imágenes localmente, asegúrate de que la ruta sea correcta. -->
+                            <!-- <img src="../img/gestion 2.webp" class="d-block w-100 object-fit-cover" alt="Taller automotriz organizado con RacerSync" style="height: 500px;"> -->
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-90 rounded p-2">
+                                <h5>Organización y Eficiencia</h5 >
+                                <p class="small">Gestión de vehículos y clientes con historial de servicio.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/img/imagen_2025-10-15_181639191.png" class="d-block w-100 object-fit-cover" alt="Interfaz del sistema de gestión RacerSync" style="height: 500px;" onerror="this.onerror=null; this.src='https://placehold.co/1000x500/212529/ffffff?text=CONTROL+DE+REPARACIONES';">
+                            <!-- <img src="../img/gestion.webp" class="d-block w-100 object-fit-cover" alt="Interfaz del sistema de gestión RacerSync" style="height: 500px;"> -->
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-90 rounded p-2">
+                                <h5>Control Total de las Reparaciones</h5>
+                                <p class="small">Seguimiento detallado del estado de cada orden de trabajo.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/img/inventario.png" class="d-block w-100 object-fit-cover" alt="Vista del inventario de repuestos y piezas" style="height: 500px;" onerror="this.onerror=null; this.src='https://placehold.co/1000x500/6C757D/ffffff?text=INVENTARIO+AUTOMATIZADO';">
+                           
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-90 rounded p-2">
+                                <h5>Inventario Automatizado</h5>
+                                <p class="small">Control de stock de repuestos y minimización de pérdidas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+    
+    <!-- FOOTER ESTANDARIZADO -->
+    <footer class="footer bg-dark text-white">
+        <div class="container">
+            <div class="row pt-5 pb-4">
+                
+                <div class="col-md-4 mb-4 mb-md-0 text-center text-md-start">
+                    <h3 class="h5 mb-3 text-primary">RacerSync</h3>
+                    <p class="small text-white-50">Soluciones de gestión automotriz hechas para la velocidad y la precisión. Control total, rendimiento máximo.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4 mb-md-0 text-center">
+                    <h3 class="h5 mb-3 text-primary">Enlaces Rápidos</h3>
+                    <div class="d-flex flex-column align-items-center">
+                        <a href="./about.html" class="btn btn-link text-white-50">Acerca de Nosotros</a>
+                        <a href="./contact.html" class="btn btn-link text-white-50">Contacta a Soporte</a>
+                        <a href="./download.html" class="btn btn-link text-white-50">Descargar Sistema</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 text-center text-md-end">
+                    <h3 class="h5 mb-3 text-primary">Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/racer.syng?igsh=YnVnNDVwZzBnZ3hk" target="_blank" class="text-white mx-2 fs-4"><i class="fab fa-instagram-square"></i></a>
+                        <a href="https://youtube.com/@racersyng?si=FI2_ikuAoRQQA6qn" target="_blank" class="text-white mx-2 fs-4"><i class="fab fa-youtube-square"></i></a>
+                    </div>
+                    <div class="mt-4">
+                        <p class="small mb-1"><i class="fas fa-envelope text-primary me-2"></i> racersyng@gmail.com</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="row border-top border-secondary pt-3">
+                <div class="col-12 text-center">
+                    <p class="small text-white-50 mb-0">&copy; 2025 RacerSync. Todos los derechos reservados. | Hecho para tu taller.</p>
+                </div>
+            </div>
         </div>
-      </div>
-    </nav>
-  </header>
-  <!--empiezo el main-->
-  <body>
-    <div class="container">
-      <h1 class="display-4 mt-4 text-center">¿Quienes somos?</h1>
-      <p class="text-center fs-5 my-4">
-        Estudiantes de bachillerato técnico en desarrollo de software, hemos
-        creado una solución intuitiva, eficiente y adaptada a las necesidades
-        del sector. Nuestro sistema permite registrar cada vehículo como un
-        perfil único, documentar su historial de reparaciones, y gestionar
-        inventarios de forma automatizada, todo desde una plataforma local y
-        segura.
+    </footer>
 
-    <h1 class="display-4 mx-5 my-4 text-center">Nuestra historia</h1>
-    <p class="mx-5 my-4 fs-5 text-center">
-      El desarrollo de nuestro sistema surge como resultado de un proceso de
-      investigación técnica y social, enfocado en comprender las necesidades
-      reales de los talleres automotrices. Como estudiantes de bachillerato
-      técnico en desarrollo de software, nos propusimos identificar los
-      principales desafíos que enfrentan estos negocios en su gestión diaria. A
-      través de entrevistas con mecánicos, encargados de taller y personal
-      administrativo, detectamos patrones comunes: pérdida de información,
-      registros manuales poco confiables, dificultad para dar seguimiento a
-      reparaciones, y una gestión de inventario limitada. Estos hallazgos
-      evidenciaron una clara oportunidad de mejora mediante la implementación de
-      soluciones tecnológicas. Con base en esta información, diseñamos un
-      sistema que responde directamente a las problemáticas observadas. Nuestro
-      software permite registrar vehículos como perfiles únicos, documentar su
-      historial de reparaciones, y administrar inventarios de forma eficiente y
-      segura. Todo ello desde una plataforma local, accesible y adaptada al
-      entorno operativo de los talleres.
-    </p>
-      </p>
-
-
-      <div id="carouselExampleRide" class="carousel slide mb-5" data-bs-ride="true">
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="../img/gestion 2.webp" class="d-block w-100" alt="taller automotriz" height="600px">
-    </div>
-    <div class="carousel-item">
-      <img src="../img/gestion.webp" class="d-block w-100" alt="sistema de gestion" height="600px">
-    </div>
-    <div class="carousel-item">
-      <img src="../img/inventario.jpg" class="d-block w-100" alt="logo de racer" height="600px">
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-
-    </div>
-
-  </body>
-<!--empiezo el footer-->
-<footer class="container-fluid bg-dark text-white m-top-6">
-  <div class="row border-top py-5 justify-content-between">
-    <div class="col-auto">
-      <h3 class="lead">RacerSync</h3>
-      <a href="./about.html" class="btn btn-link text-white">Acerca de</a>
-      <a href="./contact.html" class="btn btn-link text-white">Contacto</a>
-    </div>
-    <div class="col-auto">
-      <a href="#" class="btn btn-link text-white">Subir de página</a>
-    </div>
-  </div>
-</footer>
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"
+    ></script>
+</body>
 </html>
